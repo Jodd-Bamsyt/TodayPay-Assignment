@@ -1,62 +1,82 @@
 [
   {
     "id": 1,
-    "question": "What is the capital of France?",
-    "options": ["Berlin", "Madrid", "Paris", "London"],
-    "correctIndex": 2
+    "question": "What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "Hyperlinks and Text Markup Language",
+      "Home Tool Markup Language",
+      "Hyperlinking Text Mark Language"
+    ],
+    "correctIndex": 0
   },
   {
     "id": 2,
-    "question": "Which planet is known as the Red Planet?",
-    "options": ["Earth", "Mars", "Jupiter", "Saturn"],
-    "correctIndex": 1
+    "question": "Which CSS property controls the text size?",
+    "options": ["font-style", "text-size", "font-size", "text-style"],
+    "correctIndex": 2
   },
   {
     "id": 3,
-    "question": "Who wrote 'Hamlet'?",
-    "options": ["Charles Dickens", "William Shakespeare", "Mark Twain", "Leo Tolstoy"],
-    "correctIndex": 1
-  },
-  {
-    "id": 4,
-    "question": "What is the boiling point of water at sea level?",
-    "options": ["90°C", "100°C", "110°C", "120°C"],
-    "correctIndex": 1
-  },
-  {
-    "id": 5,
-    "question": "Which language is primarily used for Android development?",
-    "options": ["Swift", "Kotlin", "JavaScript", "Ruby"],
-    "correctIndex": 1
-  },
-  {
-    "id": 6,
-    "question": "What is the largest ocean on Earth?",
-    "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+    "question": "In JavaScript, which keyword is used to declare a variable?",
+    "options": ["var", "let", "const", "All of the above"],
     "correctIndex": 3
   },
   {
+    "id": 4,
+    "question": "What is the purpose of the 'use strict' directive in JavaScript?",
+    "options": [
+      "Enables strict mode which catches common coding errors",
+      "Declares a variable as constant",
+      "Enables asynchronous programming",
+      "None of the above"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 5,
+    "question": "Which HTTP method is used to update data on a server?",
+    "options": ["GET", "POST", "PUT", "DELETE"],
+    "correctIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "What does the CSS 'flex' property do?",
+    "options": [
+      "Defines flexible length for flex items",
+      "Specifies the flex container",
+      "Sets the flex direction",
+      "None of the above"
+    ],
+    "correctIndex": 0
+  },
+  {
     "id": 7,
-    "question": "Which element has the chemical symbol 'O'?",
-    "options": ["Gold", "Oxygen", "Silver", "Iron"],
-    "correctIndex": 1
+    "question": "Which of the following is NOT a JavaScript framework/library?",
+    "options": ["React", "Angular", "Vue", "Django"],
+    "correctIndex": 3
   },
   {
     "id": 8,
-    "question": "What year did the first man land on the moon?",
-    "options": ["1965", "1969", "1972", "1959"],
-    "correctIndex": 1
+    "question": "What is the DOM in web development?",
+    "options": [
+      "Document Object Model",
+      "Data Object Model",
+      "Digital Ordinance Model",
+      "Desktop Oriented Mode"
+    ],
+    "correctIndex": 0
   },
   {
     "id": 9,
-    "question": "Which country hosted the 2016 Summer Olympics?",
-    "options": ["China", "Brazil", "UK", "Russia"],
-    "correctIndex": 1
+    "question": "Which tag is used to include JavaScript in an HTML file?",
+    "options": ["<script>", "<js>", "<javascript>", "<code>"],
+    "correctIndex": 0
   },
   {
     "id": 10,
-    "question": "What is the powerhouse of the cell?",
-    "options": ["Nucleus", "Mitochondria", "Ribosome", "Chloroplast"],
+    "question": "What is the default display value of a <div> element?",
+    "options": ["inline", "block", "inline-block", "flex"],
     "correctIndex": 1
   }
 ]
