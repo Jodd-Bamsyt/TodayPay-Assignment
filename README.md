@@ -9,14 +9,7 @@ A clean, responsive quiz application built with the **MERN stack** (MongoDB, Exp
 - [Overview](#overview)
 - [Features](#features)
 - [Tech Stack](#tech-stack)
-- [Getting Started](#getting-started)
-- [Project Structure](#project-structure)
 - [How to Use](#how-to-use)
-- [Design Decisions](#design-decisions)
-- [Future Improvements](#future-improvements)
-- [Live Demo](#live-demo)
-- [Contact](#contact)
-
 ---
 
 ## Overview
